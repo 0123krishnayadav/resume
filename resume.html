@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Krishna Yadav - Resume</title>
+<meta name="author" content="Krishna Yadav">
+<link rel="stylesheet" href="resume.css">
+</head>
+<body>
+<header>
+  <h1>Krishna Yadav</h1>
+  <p>Senior Full Stack Engineer (Frontend-heavy) | Bengaluru, KA, India</p>
+  <p class="contact">+91 9621145321 | <a href="mailto:0123krishnayadav@gmail.com">0123krishnayadav@gmail.com</a> | <a href="https://linkedin.com/in/0123krishnayadav">linkedin.com/in/0123krishnayadav</a> | <a href="https://github.com/0123krishnayadav">github.com/0123krishnayadav</a></p>
+</header>
+
+<section>
+  <h2>Summary</h2>
+  <p>Full stack engineer with 5+ years of experience, focused on frontend at Upstox since 2024. Owns the trading charts on web, Android and iOS, and cut chart page CPU use from 100% to 20% (at 6x throttling). Before that, built Node.js and PostgreSQL services at Shipsy, including an allocation engine that lowered courier cost by 30%.</p>
+</section>
+
+<section>
+  <h2>Technical Skills</h2>
+  <p class="skills"><b>Languages:</b> TypeScript, JavaScript, SQL, Python, HTML, CSS</p>
+  <p class="skills"><b>Frontend:</b> React, Redux, Sass, TradingView charts, Mapbox, IndexedDB, Web Workers, MSW</p>
+  <p class="skills"><b>Backend:</b> Node.js, Express.js, NestJS, LoopBack, REST APIs, microservices, WebSockets, BullMQ, Bun</p>
+  <p class="skills"><b>Databases:</b> PostgreSQL, MongoDB, Redis, SQLite</p>
+  <p class="skills"><b>Tools:</b> AWS (S3), Docker, GitHub Actions, CI/CD, Firebase, SonarQube, Git, Linux, Claude Code, MCP</p>
+  <p class="skills"><b>Practices:</b> Test-driven development (TDD), spec-driven development, code and design reviews</p>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="role">
+    <div class="row"><h3>Software Development Engineer III</h3> <span>Apr 2026 – Present</span></div>
+    <div class="row sub"><span>Upstox, Bengaluru</span> <span>TypeScript, React, TradingView charts, Web Workers</span></div>
+    <ul>
+      <li>Own the trading charts at Upstox (20M+ customers): one codebase serving web, Android and iOS (WebView).</li>
+      <li>Extended TradingView charts with trading from the chart, indicators and a live price feed.</li>
+      <li>Fixed a near-frozen chart page, cutting CPU use from 100% to 20% (at 6x throttling): memoized selectors, removed repeated timezone conversions and a slow CSS :has() rule, and moved indicators and live prices to Web Workers.</li>
+      <li>Architected a TypeScript monorepo for 5 trading apps (20 engineers); shared core logic cut release time about 30%.</li>
+      <li>Mentored 10 interns and junior engineers since joining Upstox (4 currently) through code and design reviews.</li>
+    </ul>
+  </div>
+  <div class="role">
+    <div class="row"><h3>Software Development Engineer II</h3> <span>Jul 2024 – Mar 2026</span></div>
+    <div class="row sub"><span>Upstox, Bengaluru</span> <span>TypeScript, React, Redux, WebSockets, IndexedDB</span></div>
+    <ul>
+      <li>Cut memory use from 200 MB to 60 MB by moving instrument data into IndexedDB.</li>
+      <li>Removed unnecessary React re-renders on other trading screens; CPU use fell from 60% to 20% (at 6x throttling).</li>
+      <li>Created a React component library of 40+ components, used by 3+ teams across Upstox.</li>
+      <li>Introduced Firebase Remote Config for feature flags, controlled rollouts and A/B tests.</li>
+      <li>Shipped a Picture-in-Picture positions window and a demo of Pro Web on mocked APIs (MSW) for onboarding.</li>
+    </ul>
+  </div>
+  <div class="role">
+    <div class="row"><h3>Senior Software Engineer</h3> <span>Apr 2023 – Jun 2024</span></div>
+    <div class="row sub"><span>Shipsy, Bengaluru</span> <span>Node.js, NestJS, LoopBack, PostgreSQL, MongoDB, Redis, Docker, GitHub Actions</span></div>
+    <ul>
+      <li>Designed PII masking across the Node.js microservices to limit who can see personal data.</li>
+      <li>Improved geocoding accuracy by 30% by combining several providers, and added a Redis caching layer.</li>
+      <li>Reduced mapping cost and improved performance by moving from Google Maps to Mapbox.</li>
+      <li>Added SonarQube quality gates to CI/CD, reducing code issues by 40%, and tightened AWS S3 and repository access.</li>
+    </ul>
+  </div>
+  <div class="role">
+    <div class="row"><h3>Software Engineer</h3> <span>Sep 2021 – Mar 2023</span></div>
+    <div class="row sub"><span>Shipsy, Bengaluru</span> <span>Node.js, NestJS, LoopBack, PostgreSQL, MongoDB, Redis, Docker, GitHub Actions</span></div>
+    <ul>
+      <li>Built the courier allocation engine with Redis and BullMQ, cutting courier cost 30% and turnaround time 25%.</li>
+      <li>Built Optimizer-as-a-Service, a backend service handling authentication, data workflows and webhook delivery.</li>
+      <li>Built playgrounds for routing (cut proof-of-concept time by 80%) and geocoding (tests on 100K+ consignments).</li>
+      <li>Automated map cleanup with a Python (Shapely) tool for polygons, reducing manual correction by 40%.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Personal Project</h2>
+  <div class="role">
+    <div class="row"><h3>Trade Bot</h3> <span>Sep 2026 – Present</span></div>
+    <div class="row sub"><span>Automated NIFTY options trading</span> <span>TypeScript, Bun, SQLite, React</span></div>
+    <ul>
+      <li>Trades real money on live WebSocket prices, checking every order against risk limits first.</li>
+      <li>Supports 100+ strategies running together (load-tested); deployed on a 1 vCPU, 1 GB Linux server.</li>
+      <li>Wrote a backtester on past option prices; main strategy shows 32% backtested CAGR over 5.5 years, after costs.</li>
+      <li>Includes a React dashboard, crash recovery and Telegram alerts, covered by 660+ tests.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Awards</h2>
+  <p class="line">Top Contributor, Shipsy (2024) | Star Performer, Shipsy (2023, awarded twice)</p>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="role">
+    <div class="row"><h3>Bachelor of Technology in Computer Science</h3> <span>2017 – 2021</span></div>
+    <div class="row sub"><span>Government Engineering College, Sonbhadra</span> <span>Uttar Pradesh, India</span></div>
+  </div>
+</section>
+</body>
+</html>
