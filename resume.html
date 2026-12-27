@@ -15,17 +15,18 @@
 
 <section>
   <h2>Summary</h2>
-  <p>Full stack engineer with 5+ years of experience, focused on frontend at Upstox since 2024. Owns the trading charts on web, Android and iOS, and cut chart page CPU use from 100% to 20% (at 6x throttling). Before that, built Node.js and PostgreSQL services at Shipsy, including an allocation engine that lowered courier cost by 30%.</p>
+  <p>Full stack engineer with 5+ years of experience, now focused on frontend performance with React and TypeScript. Owns the trading charts at Upstox (20M+ customers) on web, Android and iOS, and led the move of 5 trading apps to one monorepo. Previously built Node.js services at Shipsy, including an allocation engine that cut courier cost by 30%.</p>
 </section>
 
 <section>
   <h2>Technical Skills</h2>
-  <p class="skills"><b>Languages:</b> TypeScript, JavaScript, SQL, Python, HTML, CSS</p>
-  <p class="skills"><b>Frontend:</b> React, Redux, Sass, TradingView charts, Mapbox, IndexedDB, Web Workers, MSW</p>
-  <p class="skills"><b>Backend:</b> Node.js, Express.js, NestJS, LoopBack, REST APIs, microservices, WebSockets, BullMQ, Bun</p>
+  <p class="skills"><b>Programming Languages:</b> TypeScript, JavaScript, SQL, Python, HTML, CSS</p>
+  <p class="skills"><b>Frontend:</b> React, Redux, Sass, TradingView charts, Mapbox, IndexedDB, Web Workers, WebSockets, Vite</p>
+  <p class="skills"><b>Backend:</b> Node.js, Express.js, NestJS, LoopBack, REST APIs, microservices, BullMQ, Bun</p>
   <p class="skills"><b>Databases:</b> PostgreSQL, MongoDB, Redis, SQLite</p>
-  <p class="skills"><b>Tools:</b> AWS (S3), Docker, GitHub Actions, CI/CD, Firebase, SonarQube, Git, Linux, Claude Code, MCP</p>
-  <p class="skills"><b>Practices:</b> Test-driven development (TDD), spec-driven development, code and design reviews</p>
+  <p class="skills"><b>Tools:</b> AWS (S3), Docker, GitHub Actions, CI/CD, Firebase, SonarQube, Git, Linux</p>
+  <p class="skills"><b>AI-assisted development:</b> Claude Code, MCP, custom agent skills, AGENTS.md rules, permission guardrails</p>
+  <p class="skills"><b>Practices:</b> Test-driven development (React Testing Library, MSW), spec-driven development, code and design reviews</p>
 </section>
 
 <section>
@@ -34,11 +35,11 @@
     <div class="row"><h3>Software Development Engineer III</h3> <span>Apr 2026 – Present</span></div>
     <div class="row sub"><span>Upstox, Bengaluru</span> <span>TypeScript, React, TradingView charts, Web Workers</span></div>
     <ul>
-      <li>Own the trading charts at Upstox (20M+ customers): one codebase serving web, Android and iOS (WebView).</li>
-      <li>Extended TradingView charts with trading from the chart, indicators and a live price feed.</li>
-      <li>Fixed a near-frozen chart page, cutting CPU use from 100% to 20% (at 6x throttling): memoized selectors, removed repeated timezone conversions and a slow CSS :has() rule, and moved indicators and live prices to Web Workers.</li>
-      <li>Architected a TypeScript monorepo for 5 trading apps (20 engineers); shared core logic cut release time about 30%.</li>
-      <li>Mentored 10 interns and junior engineers since joining Upstox (4 currently) through code and design reviews.</li>
+      <li>Fixed a near-frozen chart page, cutting CPU use from 100% to 20% (at 6x throttling): moved indicators and live prices to Web Workers, memoized selectors and removed a slow CSS :has() rule; user complaints fell.</li>
+      <li>Architected a TypeScript monorepo for 5 trading apps, leading 4 engineers; cut release time about 30%.</li>
+      <li>Own the trading charts, one codebase serving web, Android and iOS (WebView); extended TradingView with trading from the chart, indicators and a live price feed.</li>
+      <li>Introduced AI-assisted development, now used by the team for features, refactoring, tests and code review.</li>
+      <li>Mentored 10 interns and junior engineers (4 currently) through code and design reviews.</li>
     </ul>
   </div>
   <div class="role">
@@ -46,20 +47,19 @@
     <div class="row sub"><span>Upstox, Bengaluru</span> <span>TypeScript, React, Redux, WebSockets, IndexedDB</span></div>
     <ul>
       <li>Cut memory use from 200 MB to 60 MB by moving instrument data into IndexedDB.</li>
-      <li>Removed unnecessary React re-renders on other trading screens; CPU use fell from 60% to 20% (at 6x throttling).</li>
-      <li>Created a React component library of 40+ components, used by 3+ teams across Upstox.</li>
+      <li>Cut CPU use on other trading screens from 60% to 20% (at 6x throttling) by removing unnecessary React re-renders.</li>
+      <li>Created a React library of 40+ components used by 3+ Upstox teams, and helped build an MCP server for it.</li>
       <li>Introduced Firebase Remote Config for feature flags, controlled rollouts and A/B tests.</li>
-      <li>Shipped a Picture-in-Picture positions window and a demo of Pro Web on mocked APIs (MSW) for onboarding.</li>
+      <li>Shipped a Picture-in-Picture positions window and an onboarding demo of Pro Web on mocked APIs (MSW).</li>
     </ul>
   </div>
   <div class="role">
     <div class="row"><h3>Senior Software Engineer</h3> <span>Apr 2023 – Jun 2024</span></div>
     <div class="row sub"><span>Shipsy, Bengaluru</span> <span>Node.js, NestJS, LoopBack, PostgreSQL, MongoDB, Redis, Docker, GitHub Actions</span></div>
     <ul>
-      <li>Designed PII masking across the Node.js microservices to limit who can see personal data.</li>
-      <li>Improved geocoding accuracy by 30% by combining several providers, and added a Redis caching layer.</li>
-      <li>Reduced mapping cost and improved performance by moving from Google Maps to Mapbox.</li>
-      <li>Added SonarQube quality gates to CI/CD, reducing code issues by 40%, and tightened AWS S3 and repository access.</li>
+      <li>Designed PII masking across the Node.js microservices, and tightened AWS S3 and repository access.</li>
+      <li>Improved geocoding accuracy by 30% using several providers and Redis caching; moved to Mapbox to cut cost.</li>
+      <li>Added SonarQube quality gates to CI/CD, reducing code issues by 40%.</li>
     </ul>
   </div>
   <div class="role">
@@ -68,8 +68,8 @@
     <ul>
       <li>Built the courier allocation engine with Redis and BullMQ, cutting courier cost 30% and turnaround time 25%.</li>
       <li>Built Optimizer-as-a-Service, a backend service handling authentication, data workflows and webhook delivery.</li>
-      <li>Built playgrounds for routing (cut proof-of-concept time by 80%) and geocoding (tests on 100K+ consignments).</li>
-      <li>Automated map cleanup with a Python (Shapely) tool for polygons, reducing manual correction by 40%.</li>
+      <li>Built a routing test tool that cut proof-of-concept time by 80%, and a geocoding tool tested on 100K+ consignments.</li>
+      <li>Built a Python (Shapely) tool that cleans up map polygons, reducing manual correction by 40%.</li>
     </ul>
   </div>
 </section>
@@ -80,10 +80,10 @@
     <div class="row"><h3>Trade Bot</h3> <span>Sep 2026 – Present</span></div>
     <div class="row sub"><span>Automated NIFTY options trading</span> <span>TypeScript, Bun, SQLite, React</span></div>
     <ul>
-      <li>Trades real money on live WebSocket prices, checking every order against risk limits first.</li>
-      <li>Supports 100+ strategies running together (load-tested); deployed on a 1 vCPU, 1 GB Linux server.</li>
-      <li>Wrote a backtester on past option prices; main strategy shows 32% backtested CAGR over 5.5 years, after costs.</li>
-      <li>Includes a React dashboard, crash recovery and Telegram alerts, covered by 660+ tests.</li>
+      <li>Runs multiple strategies on live WebSocket prices (paper or live), with every order sent through a risk manager.</li>
+      <li>Wrote a backtester that replays the bot's own code on 5.5 years of real option prices, including trading costs.</li>
+      <li>Added a React dashboard, crash recovery and Telegram alerts, covered by 660+ automated tests (Bun test runner).</li>
+      <li>Built with Claude Code using custom skills, written agent rules, a read-only database, and required tests and reviews.</li>
     </ul>
   </div>
 </section>

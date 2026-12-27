@@ -1,2 +1,6 @@
 .DS_Store
 .build/
+
+# Drafts with made-up values: never commit or send
+*.mock.html
+MOCK_*.pdf
